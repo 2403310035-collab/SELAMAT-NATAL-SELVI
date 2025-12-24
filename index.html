@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Unspoken Chapter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animasi Santa Claus -->
+    <div class="santa-container">
+        <div class="santa">
+            🎅
+        </div>
+    </div>
+
+    <!-- Animasi Pohon Natal -->
+    <div class="christmas-trees">
+        <div class="tree tree-1">🎄</div>
+        <div class="tree tree-2">🎄</div>
+        <div class="tree tree-3">🎄</div>
+    </div>
+
+    <!-- Salju Jatuh -->
+    <div class="snowflakes" aria-hidden="true">
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+    </div>
+
+   <!-- Background Music -->
+    <audio id="background-music" loop preload="auto">
+        <source src="audio/christmas-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Landing Page -->
+    <div id="landing-page" class="page active">
+        <div class="landing-content">
+            <h1 class="glitch" data-text="The Unspoken Chapter">The Unspoken Chapter</h1>
+            <p class="subtitle">Bab yang Tak Terucap</p>
+            <div class="name-input-container">
+                <input type="text" id="recipient-name" placeholder="Masukkan nama kamu..." maxlength="20">
+                <button id="start-btn" class="elegant-btn">Mulai Perjalanan</button>
+            </div>
+        </div>
+        <div class="particles"></div>
+    </div>
+
+    <!-- Main Content -->
+    <div id="main-content" class="page">
+        <div class="navigation">
+            <button id="prev-btn" class="nav-btn">‹</button>
+            <span id="page-indicator">1 / 7</span>
+            <button id="next-btn" class="nav-btn">›</button>
+        </div>
+
+        <!-- Slide 1: Opening -->
+        <div class="slide active" data-slide="1">
+            <div class="content-wrapper">
+                <div class="text-content fade-in">
+                    <h2 class="elegant-title">Untuk <span id="name-display-1" class="highlight-name">Kamu</span></h2>
+                    <div class="typewriter-container">
+                        <p class="typewriter-text" data-text="Hai... aku tau ini mungkin terdengar tiba-tiba, tapi aku ingin kamu tahu sesuatu. Di antara semua momen yang kita lalui bersama, ada perasaan yang tumbuh dalam diam. Perasaan yang mungkin belum sempat aku ungkapkan dengan kata-kata yang tepat...">
+                        </p>
+                    </div>
+                    <div class="decorative-line">
+                        <span>✨</span>
+                        <span class="line"></span>
+                        <span>💫</span>
+                        <span class="line"></span>
+                        <span>✨</span>
+                    </div>
+                </div>
+                <div class="image-container">
+                    <div class="blur-overlay"></div>
+                    <img src="images/WhatsApp Image 2025-12-24 at 14.30.23.jpeg" alt="Moment 1" class="main-image">
+                    <div class="image-ornament">🎄</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: Photo 1 -->
+        <div class="slide" data-slide="2">
+            <div class="content-wrapper reverse">
+                <div class="image-container large">
+                    <div class="blur-overlay"></div>
+                    <img src="images/WhatsApp Image 2025-12-24 at 14.30.24.jpeg" alt="Moment 2" class="main-image">
+                    <div class="image-ornament">⭐</div>
+                </div>
+                <div class="text-content fade-in">
+                    <h3 class="verse-title">Tentang Kehadiranmu 💕</h3>
+                    <div class="typewriter-container">
+                        <p class="typewriter-text" data-text="Setiap kali kamu ada di dekatku, rasanya dunia jadi lebih berwarna. Senyummu yang sederhana, tawamu yang tulus, bahkan diam-diammu yang nyaman... semuanya berarti buat aku. Kamu mungkin nggak sadar, tapi kehadiranmu selalu bikin hari-hariku lebih berarti.">
+                        </p>
+                    </div>
+                    <div class="decorative-line">
+                        <span>💝</span>
+                        <span class="line"></span>
+                        <span>🎀</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Photo 2 -->
+        <div class="slide" data-slide="3">
+            <div class="content-wrapper">
+                <div class="text-content fade-in">
+                    <h3 class="verse-title">Maaf... 🙏</h3>
+                    <div class="typewriter-container">
+                        <p class="typewriter-text" data-text="Aku minta maaf kalau selama ini aku sering salah paham sama maksud kamu. Maaf kalau kata-kataku kadang menyakiti atau membuat kamu kecewa. Aku tau aku bukan yang sempurna, masih banyak kekurangan yang harus aku perbaiki. Tapi percayalah, aku selalu berusaha jadi lebih baik, terutama untukmu.">
+                        </p>
+                    </div>
+                    <div class="decorative-line">
+                        <span>🕊️</span>
+                        <span class="line"></span>
+                        <span>💙</span>
+                        <span class="line"></span>
+                        <span>🕊️</span>
+                    </div>
+                </div>
+                <div class="image-container">
+                    <div class="blur-overlay"></div>
+                    <img src="images/WhatsApp Image 2025-12-24 at 14.30.24 (1).jpeg" alt="Moment 3" class="main-image">
+                    <div class="image-ornament">🎁</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Photo 3 -->
+        <div class="slide" data-slide="4">
+            <div class="content-wrapper reverse">
+                <div class="image-container large">
+                    <div class="blur-overlay"></div>
+                    <img src="images/WhatsApp Image 2025-12-24 at 14.30.25.jpeg" alt="Moment 4" class="main-image">
+                    <div class="image-ornament">🌟</div>
+                </div>
+                <div class="text-content fade-in">
+                    <h3 class="verse-title">Yang Aku Rasakan 💫</h3>
+                    <div class="typewriter-container">
+                        <p class="typewriter-text" data-text="Entah sejak kapan, tapi setiap kali mikirin kamu, hati ini rasanya hangat. Setiap notifikasi dari kamu bikin senyum tanpa sadar. Setiap cerita kamu, pengen aku dengerin sampai berjam-jam. Mungkin ini terdengar berlebihan, tapi itulah yang aku rasakan setiap hari... dan aku gak bisa lagi menyembunyikannya.">
+                        </p>
+                    </div>
+                    <div class="decorative-line">
+                        <span>💖</span>
+                        <span class="line"></span>
+                        <span>✨</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Photo 4 -->
+        <div class="slide" data-slide="5">
+            <div class="content-wrapper">
+                <div class="text-content fade-in">
+                    <h3 class="verse-title">Terima Kasih... 🌸</h3>
+                    <div class="typewriter-container">
+                        <p class="typewriter-text" data-text="Terima kasih sudah bertahan di sampingku meskipun aku sering bikin salah. Terima kasih untuk setiap kesabaran, setiap pengertian, dan setiap momen yang kamu bagikan denganku. Terima kasih karena kamu tetap ada, bahkan ketika aku belum bisa jadi yang terbaik untukmu.">
+                        </p>
+                    </div>
+                    <div class="decorative-line">
+                        <span>🌹</span>
+                        <span class="line"></span>
+                        <span>💕</span>
+                        <span class="line"></span>
+                        <span>🌹</span>
+                    </div>
+                </div>
+                <div class="image-container">
+                    <div class="blur-overlay"></div>
+                    <img src="images/WhatsApp Image 2025-12-24 at 14.30.25 (1).jpeg" alt="Moment 5" class="main-image">
+                    <div class="image-ornament">🎄</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Photo 5 -->
+        <div class="slide" data-slide="6">
+            <div class="content-wrapper reverse">
+                <div class="image-container large">
+                    <div class="blur-overlay"></div>
+                    <img src="images/12.jpeg" alt="Moment 6" class="main-image">
+                    <div class="image-ornament">⭐</div>
+                </div>
+                <div class="text-content fade-in">
+                    <h3 class="verse-title">Natal Ini... 🎄</h3>
+                    <div class="typewriter-container">
+                        <p class="typewriter-text" data-text="Di malam Natal yang penuh kehangatan ini, aku ingin kamu tahu betapa istimewanya kamu bagiku. Meski kita belum punya label resmi, tapi perasaan ini nyata. Lebih nyata dari apapun yang pernah aku rasakan. Dan aku berharap, kita bisa terus menulis cerita ini bersama... dengan lebih banyak tawa, lebih banyak kenangan indah.">
+                        </p>
+                    </div>
+                    <div class="decorative-line">
+                        <span>🎅</span>
+                        <span class="line"></span>
+                        <span>🎄</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Closing -->
+        <div class="slide" data-slide="7">
+            <div class="content-wrapper centered">
+                <div class="text-content fade-in final-message">
+                    <h2 class="elegant-title christmas-glow">🎄 Selamat Natal, <span id="name-display-2" class="highlight-name">Kamu</span> 🎄</h2>
+                    <div class="typewriter-container">
+                        <p class="typewriter-text large" data-text="Semoga Natal ini membawa kebahagiaan untukmu. Semoga setiap doa dan harapanmu terkabul. Dan semoga... kita bisa terus bersama, berbagi cerita, tawa, dan momen-momen indah lainnya. Aku berjanji akan terus belajar untuk jadi lebih baik, untuk layak berada di sisimu.">
+                        </p>
+                    </div>
+                    <div class="decorative-line large">
+                        <span>⭐</span>
+                        <span class="line"></span>
+                        <span>🎄</span>
+                        <span class="line"></span>
+                        <span>🎁</span>
+                        <span class="line"></span>
+                        <span>⭐</span>
+                    </div>
+                    <div class="signature">
+                        <p>Dengan perasaan yang tulus dan penuh harap,</p>
+                        <p class="from">— Yang selalu memikirkanmu 💕</p>
+                    </div>
+                    <div class="christmas-wishes">
+                        <p class="merry-christmas">✨ Merry Christmas ✨</p>
+                        <p class="year">2024</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
